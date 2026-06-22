@@ -56,14 +56,22 @@ button{
     border:none;
     padding:10px 20px;
     border-radius:8px;
+    margin-left:670px;
 }
 
 button:hover{
-    background-color:#00a844;
+    background-color:#29ff7e;
 }
 
 h4{
     background-color:#1e1e1e;
     padding:10px;
     border-left:4px solid #00c853;
+}
+h1{
+    display:flex;
+    align-items: center;
+    flex-direction: column;
+    background-color:#252424;
+
 }

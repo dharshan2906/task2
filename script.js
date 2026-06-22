@@ -9,15 +9,12 @@ function press() {
   }
 
   print = true;
-  const data = fetch("https://jsonplaceholder.typicode.com/users")
+  fetch("https://jsonplaceholder.typicode.com/users")
     .then((response) => response.json())
     .then((data) => {
       setTimeout(() => {
         h3.innerText = "Loaded successfully";
-        const da = document.createElement("h3");
-        da.innerText =
-          "Name                    Email                               phone";
-        document.body.appendChild(da);
+
         for (let i = 0; i < data.length; i++) {
           let name = data[i].name;
           let email = data[i].email;
